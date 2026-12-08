@@ -57,7 +57,7 @@
       </div>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://video-reason.com/">VBVR</a></h3>
+      <h3 align="center"><a href="https://video-reason.com/?v=vbvr">VBVR</a></h3>
       <p align="center"><strong>A Very Big Video Reasoning Suite</strong></p>
       <p>
         Our first investigation on whether video generation models can solve visual reasoning tasks through generation.
